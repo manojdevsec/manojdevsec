@@ -1,81 +1,128 @@
+<!-- ==================== BANNER ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=180&section=header&text=Manoj%20Aluri&fontSize=42&fontColor=F8FAFC&fontAlignY=35&desc=Building%20scalable%20systems%20%7C%20Full-Stack%20%26%20Cloud&descAlignY=55&descSize=16" width="100%"/>
+</div>
 
-::: {align="center"}
-# MANOJ ALURI
+<!-- ==================== TYPING ANIMATION ==================== -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Full-Stack+Developer+%7C+Cloud+%26+Backend;Building+production-grade+systems;Open+to+12-20+LPA+opportunities;JAIN+(Deemed-to-be+University)" alt="Typing SVG" />
+  </a>
+</div>
 
-### Security-Focused Software Engineer \| B.Tech CSE
+<br/>
 
-**Building practical software across backend engineering, cloud &
-network operations, and cybersecurity.**
+<!-- ==================== INTRO ==================== -->
+<div align="center">
+  <h3>👋 Hi, I’m <strong>Manoj Aluri</strong></h3>
+  <p>
+    Software Engineer focused on building <strong>reliable, scalable, and high-performance</strong> applications.<br/>
+    Currently pursuing my degree at <strong>JAIN (Deemed-to-be University)</strong> while shipping production-ready systems<br/>
+    and continuously deepening expertise in modern backend, cloud, and full-stack technologies.
+  </p>
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-:::
+---
 
-------------------------------------------------------------------------
+### 🚀 About Me
 
-## Profile
+- 🔭 Currently building **production-grade full-stack & cloud-native applications**
+- 🌱 Deepening expertise in **System Design, Distributed Systems, and Cloud Architecture**
+- 💼 Actively looking for **Full-time / Internship roles** in the **12–20 LPA** range
+- ⚡ Strong focus on clean code, performance, observability, and developer experience
+- 💬 Ask me about **Node.js, TypeScript, React, AWS, Docker, System Design**
+- 📫 Reach me at: **your.email@gmail.com**
 
-B.Tech Computer Science and Engineering student focused on developing
-reliable, secure, and practical technology solutions. Interested in
-backend development, Linux systems, networking, server management, and
-cybersecurity.
+---
 
--   **Primary focus:** Backend engineering, network infrastructure, and
-    security.
--   **Engineering approach:** Build, test, troubleshoot, document, and
-    improve.
--   **Current direction:** Cloud and network automation, system
-    reliability, and secure application development.
+### 🛠️ Tech Stack
 
-## Technical Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs,express,mongodb,postgres,redis,docker,kubernetes,aws,linux,git,githubactions,figma&perline=8" />
+</p>
 
-  Area                 Core technologies
-  -------------------- ----------------------------------------------------------
-  Programming          Java, Python
-  Backend & APIs       REST API development, backend fundamentals
-  Mobile development   Android development with Java
-  Systems              Linux, server management
-  Networking           TCP/IP, network fundamentals, CCNA concepts
-  Security             Cybersecurity fundamentals, security-focused development
-  Tools                Git, GitHub, Android Studio
+<details>
+<summary><b>View detailed skills</b></summary>
 
-## Featured Projects
+| Category              | Technologies |
+|-----------------------|--------------|
+| **Languages**         | TypeScript, JavaScript, Python, SQL |
+| **Frontend**          | React, Next.js, Tailwind CSS, Redux/Zustand |
+| **Backend**           | Node.js, Express, NestJS, FastAPI |
+| **Databases**         | PostgreSQL, MongoDB, Redis, Prisma |
+| **Cloud & DevOps**    | AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, GitHub Actions |
+| **Tools**             | Git, Linux, Nginx, Postman, VS Code |
 
-### MAXNGO --- AI-Powered Autonomous Cloud & Network Operations Platform
+</details>
 
-A flagship engineering project focused on bringing intelligence and
-automation to cloud and network operations.
+---
 
--   Focus areas: infrastructure monitoring, operational visibility,
-    incident handling, and automation.
--   Goal: simplify operational workflows and improve system reliability.
--   **Status:** In development.
+### 📊 GitHub Analytics
 
-### RoadGuard --- Android Safety Application
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</div>
 
-An Android application project focused on personal safety and
-emergency-support workflows.
+<br/>
 
--   Built with Java and Android development tools.
--   Includes application screens and permission workflows.
--   **Status:** In development.
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
-## Core Strengths
+---
 
--   Linux systems and command-line troubleshooting
--   Networking fundamentals and infrastructure concepts
--   Backend and REST API fundamentals
--   Security-aware application development
--   Technical problem-solving and project implementation
+### 🐍 Contribution Snake
 
-## Current Learning Focus
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 
-Cloud and network operations · Automation · Backend engineering · Linux
-administration · Cybersecurity
+---
 
-------------------------------------------------------------------------
+### 🏆 Featured Projects
 
-::: {align="center"}
-**Open to learning, building, and collaborating on meaningful
-engineering projects.**
-:::
+> Replace the links and descriptions with your real high-impact projects.
+
+| Project | Description | Tech | Link |
+|---------|-------------|------|------|
+| **Project Alpha** | High-performance full-stack platform with real-time features & scalable backend | Next.js · Node.js · PostgreSQL · Redis · AWS | [Live](#) · [Code](#) |
+| **Cloud Native API** | Production-ready REST + GraphQL API with authentication, rate limiting & monitoring | NestJS · Docker · Kubernetes · AWS | [Code](#) |
+| **System Design Suite** | Collection of system design implementations & case studies | Distributed Systems · Caching · Queues | [Code](#) |
+
+---
+
+### 🎓 Education
+
+**JAIN (Deemed-to-be University)**  
+Bachelor of Technology / Computer Science & Engineering  
+*Expected Graduation: 20XX*
+
+---
+
+### 📫 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://yourportfolio.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=38BDF8" alt="Profile views"/>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=120&section=footer"/>
+</div>
