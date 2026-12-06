@@ -1,24 +1,22 @@
-<!-- ==================== BANNER ==================== -->
+<!-- ==================== 3D WAVE BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=180&section=header&text=Manoj%20Aluri&fontSize=42&fontColor=F8FAFC&fontAlignY=35&desc=Building%20scalable%20systems%20%7C%20Full-Stack%20%26%20Cloud&descAlignY=55&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,30:1E3A8A,70:0EA5E9,100:0F172A&height=220&section=header&text=Manoj%20Aluri&fontSize=48&fontColor=F8FAFC&fontAlignY=32&desc=Full-Stack%20%7C%20Cloud%20%7C%20System%20Design&descAlignY=52&descSize=18&animation=fadeIn" width="100%"/>
 </div>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Full-Stack+Developer+%7C+Cloud+%26+Backend;Building+production-grade+systems;Open+to+12-20+LPA+opportunities;JAIN+(Deemed-to-be+University)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+Scalable+Systems;Full-Stack+%26+Cloud+Engineer;Open+to+12-20+LPA+Opportunities;JAIN+(Deemed-to-be+University)" alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
 
-<!-- ==================== INTRO ==================== -->
 <div align="center">
-  <h3>👋 Hi, I’m <strong>Manoj Aluri</strong></h3>
+  <h2>👋 Hi, I’m <strong>Manoj Aluri</strong></h2>
   <p>
-    Software Engineer focused on building <strong>reliable, scalable, and high-performance</strong> applications.<br/>
-    Currently pursuing my degree at <strong>JAIN (Deemed-to-be University)</strong> while shipping production-ready systems<br/>
-    and continuously deepening expertise in modern backend, cloud, and full-stack technologies.
+    Software Engineer specializing in <strong>scalable full-stack systems</strong>, cloud architecture, and clean backend design.<br/>
+    Currently at <strong>JAIN (Deemed-to-be University)</strong> · Actively seeking <strong>12–20 LPA</strong> roles.
   </p>
 </div>
 
@@ -26,48 +24,48 @@
 
 ### 🚀 About Me
 
-- 🔭 Currently building **production-grade full-stack & cloud-native applications**
-- 🌱 Deepening expertise in **System Design, Distributed Systems, and Cloud Architecture**
-- 💼 Actively looking for **Full-time / Internship roles** in the **12–20 LPA** range
-- ⚡ Strong focus on clean code, performance, observability, and developer experience
-- 💬 Ask me about **Node.js, TypeScript, React, AWS, Docker, System Design**
-- 📫 Reach me at: **your.email@gmail.com**
+- 🔭 Building production-grade full-stack & cloud-native applications
+- 🌱 Deep diving into **System Design, Distributed Systems & AWS**
+- 💼 Open to full-time / internship opportunities (12–20 LPA)
+- ⚡ Focus on performance, observability, and developer experience
+- 💬 Ask me about **TypeScript • Node.js • React • AWS • Docker • System Design**
+- 📫 **your.email@gmail.com**
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs,express,mongodb,postgres,redis,docker,kubernetes,aws,linux,git,githubactions,figma&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs,express,nestjs,postgres,mongodb,redis,docker,kubernetes,aws,linux,git,githubactions,prisma,figma&perline=9" />
 </p>
-
-<details>
-<summary><b>View detailed skills</b></summary>
-
-| Category              | Technologies |
-|-----------------------|--------------|
-| **Languages**         | TypeScript, JavaScript, Python, SQL |
-| **Frontend**          | React, Next.js, Tailwind CSS, Redux/Zustand |
-| **Backend**           | Node.js, Express, NestJS, FastAPI |
-| **Databases**         | PostgreSQL, MongoDB, Redis, Prisma |
-| **Cloud & DevOps**    | AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, GitHub Actions |
-| **Tools**             | Git, Linux, Nginx, Postman, VS Code |
-
-</details>
 
 ---
 
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+### 🧊 3D Contribution Graph (Animated)
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D Animated Contribution"/>
 </div>
 
 ---
@@ -86,31 +84,29 @@
 
 ### 🏆 Featured Projects
 
-> Replace the links and descriptions with your real high-impact projects.
-
-| Project | Description | Tech | Link |
-|---------|-------------|------|------|
-| **Project Alpha** | High-performance full-stack platform with real-time features & scalable backend | Next.js · Node.js · PostgreSQL · Redis · AWS | [Live](#) · [Code](#) |
-| **Cloud Native API** | Production-ready REST + GraphQL API with authentication, rate limiting & monitoring | NestJS · Docker · Kubernetes · AWS | [Code](#) |
-| **System Design Suite** | Collection of system design implementations & case studies | Distributed Systems · Caching · Queues | [Code](#) |
+| Project | Description | Tech Stack | Links |
+|---------|-------------|------------|-------|
+| **Project Alpha** | High-performance full-stack platform with real-time features | Next.js · Node.js · PostgreSQL · Redis · AWS | [Live](#) · [Code](#) |
+| **Cloud Native API** | Production REST + GraphQL API with auth, rate limiting & monitoring | NestJS · Docker · Kubernetes · AWS | [Code](#) |
+| **System Design Lab** | Collection of system design case studies & implementations | Distributed Systems · Caching · Queues | [Code](#) |
 
 ---
 
 ### 🎓 Education
 
 **JAIN (Deemed-to-be University)**  
-Bachelor of Technology / Computer Science & Engineering  
+B.Tech / Computer Science & Engineering  
 *Expected Graduation: 20XX*
 
 ---
 
-### 📫 Let's Connect
+### 📫 Connect With Me
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://yourportfolio.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=About.me&logoColor=white)](https://yourportfolio.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
 </div>
@@ -118,11 +114,11 @@ Bachelor of Technology / Computer Science & Engineering
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=38BDF8" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=38BDF8&label=Profile+Views" alt="Profile views"/>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=120&section=footer"/>
 </div>
