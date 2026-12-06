@@ -1,6 +1,6 @@
 <!-- ==================== 3D WAVE BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,30:1E3A8A,70:0EA5E9,100:0F172A&height=220&section=header&text=Manoj%20Aluri&fontSize=48&fontColor=F8FAFC&fontAlignY=32&desc=Full-Stack%20%7C%20Cloud%20%7C%20System%20Design&descAlignY=52&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,30:1E3A8A,70:0EA5E9,100:0F172A&height=220&section=header&text=Manoj%20. A&fontSize=48&fontColor=F8FAFC&fontAlignY=32&desc=Full-Stack%20%7C%20Cloud%20%7C%20System%20Design&descAlignY=52&descSize=18&animation=fadeIn" width="100%"/>
 </div>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
@@ -16,7 +16,7 @@
   <h2>👋 Hi, I’m <strong>MANOJ. A</strong></h2>
   <p>
     Software Engineer specializing in <strong>scalable full-stack systems</strong>, cloud architecture, and clean backend design.<br/>
-    Currently at <strong>JAIN (Deemed-to-be University)</strong> · Actively seeking <strong>12–20 LPA</strong> roles.
+    Currently at <strong>JAIN (Deemed-to-be University)</strong>
   </p>
 </div>
 
