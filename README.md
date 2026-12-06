@@ -13,7 +13,7 @@
 <br/>
 
 <div align="center">
-  <h2>👋 Hi, I’m <strong>Manoj Aluri</strong></h2>
+  <h2>👋 Hi, I’m <strong>MANOJ. A</strong></h2>
   <p>
     Software Engineer specializing in <strong>scalable full-stack systems</strong>, cloud architecture, and clean backend design.<br/>
     Currently at <strong>JAIN (Deemed-to-be University)</strong> · Actively seeking <strong>12–20 LPA</strong> roles.
@@ -26,7 +26,7 @@
 
 - 🔭 Building production-grade full-stack & cloud-native applications
 - 🌱 Deep diving into **System Design, Distributed Systems & AWS**
-- 💼 Open to full-time / internship opportunities (12–20 LPA)
+- 💼 Open to full-time / internship opportunities 
 - ⚡ Focus on performance, observability, and developer experience
 - 💬 Ask me about **TypeScript • Node.js • React • AWS • Docker • System Design**
 - 📫 **your.email@gmail.com**
